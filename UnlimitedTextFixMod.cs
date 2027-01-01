@@ -18,7 +18,7 @@ using UnityEngine;
 namespace UnlimitedTextFix
 {
     /// <summary>
-    /// 独立补丁 mod：不改 GoghUnlimitedText 原 dll，只把输入框长度限制解锁。
+    /// 独立补丁 mod：只把输入框长度限制解锁（不改别的 mod、不写存档）。
     /// 9 条 patch；OnEnable 回调直接解锁单实例（<5ms），完整扫描仅作兜底。
     /// patch<9 兜底 2s；patch=9 兜底 10s；legacy=不干预，交回原 2s 扫描。
     /// </summary>

@@ -15,7 +15,7 @@
 
 UnlimitedTextFix 是一个 gogh 的补丁模组：把游戏里各种输入框的「最大字数」解除掉 —— 聊天框、任务（MyMission）、起名等输入框都能继续打更多字。
 
-它是一个**独立补丁**：不改 GoghUnlimitedText 的 dll，只负责解除输入框的长度限制。
+只负责解除输入框的长度限制：不碰别的 mod，不写存档。
 
 安装很简单：装好 MelonLoader，把 `UnlimitedTextFix.dll` 丢进 `Mods`，再开启游戏。自动生效，没有快捷键。
 
@@ -95,10 +95,6 @@ gogh 文件夹\Mods\UnlimitedTextFix.dll
 ### 怎么确认生效了？
 
 看 `MelonLoader\Latest.log` 里的 `[UTF] v0.2.0 loaded` / `patches=9/9`；然后去聊天框打一长串字试试。
-
-### 和 GoghUnlimitedText 冲突吗？
-
-不冲突。UnlimitedTextFix 不改它的 dll，只解除输入框的长度限制。
 
 ### 可以和其他模组一起用吗？
 
